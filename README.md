@@ -112,3 +112,17 @@ Cite relevant papers, articles, or resources that supported your project.
 ## 🙏 **Acknowledgements** (Optional but encouraged)
 
 Thank your Challenge Advisor, host company representatives, TA, and others who supported your project.
+
+
+## Environment setup
+
+Everyone uses the same pinned dependencies (Python 3.13):
+
+```bash
+python3.13 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python -m ipykernel install --user --name pharma1b-venv --display-name "Python (pharma1b .venv)"
+```
+
+In VS Code/Jupyter, select the **Python (pharma1b .venv)** kernel for the notebooks. If you add a package, pin it in `requirements.txt` (`pip freeze | grep <pkg>`).
